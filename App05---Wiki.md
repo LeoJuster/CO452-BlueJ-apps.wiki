@@ -53,9 +53,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 200,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
 | 02 | Add Product | id = 201,<br/> Name = "Samsung Galaxy S20" | Product added |  Product added| |
-| 03 | Add Product | id = 202,<br/> Name = "Apple iPhone 11" | Product added |  |product added |
-| 04 | Add Product | id = 203,<br/> Name = "Apple iPhone 12" | Product added |  | product added|
-| 05 | Add Product | id = 204,<br/> Name = "Motorola G9 Plus" | Product added |  | products added|
+| 03 | Add Product | id = 202,<br/> Name = "Apple iPhone 11" | Product added | products added | |
+| 04 | Add Product | id = 203,<br/> Name = "Apple iPhone 12" | Product added | products added | |
+| 05 | Add Product | id = 204,<br/> Name = "Motorola G9 Plus" | Product added | products added | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | product added | error message was not shown |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | product added |error message was not shown |
 | 08 | Remove Product | id = 113| Product removed | product removed | |
