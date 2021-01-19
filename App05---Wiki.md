@@ -66,8 +66,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 13 | Sell Product | id = 201,<br/> amount = 2 | quantity = 6 | error | |   
 | 14 | Sell Product<br/>(> stock) | id = 201,<br/> amount = 10 | quantity = 0 |error  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 201,<br/> quantity = -2 | Error Message | error | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed | erorr |asked for id of products do it did not search the name |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | Error |asked for id of products, so it did not search the name |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | all low stock products appeared | |
 
 *Rename should have been added, and rename with a blank name*
 
