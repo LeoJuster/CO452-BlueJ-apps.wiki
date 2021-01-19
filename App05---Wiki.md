@@ -40,7 +40,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 #### Visual Paradigm
 Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
 
-Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
+Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app05-stock/App05%20classes.jpg)
 
 *The student must replace this UML diagram with their own class diagram!*
 
