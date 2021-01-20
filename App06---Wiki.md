@@ -45,7 +45,7 @@ The design must be an extension of this basic design.
 | 02 | South from Lab | "Go South" from valley | 'There is  no door' message | 'There is  no door' message | |    
 | 03 | Wrong Direction | "Go" from lab | Go where? message | Go where? message | |   
 
-![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/TEST%20DOCUMENT.png)
+![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/images/TEST%20DOCUMENT.png)
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
