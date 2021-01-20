@@ -55,7 +55,7 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/testing%202.png)
+![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/testing%202.png,https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/testing%203.png)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
