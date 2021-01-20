@@ -41,9 +41,9 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | South from outside the university | "Go South" from outside | Enter Lab | Enter Lab | |    
+| 02 | South from Lab | "Go South" from valley | 'There is  no door' message | 'There is  no door' message | |    
+| 03 | Wrong Direction | "Go" from lab | Go where? message | Go where? message | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
@@ -55,8 +55,8 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/testing%202.png)
-![Example Game](https://github.com/LeoJuster/CO452-BlueJ-apps/blob/master/app06-ZuulGame/testing%203.png)
+![Example Game]()
+![Example Game]()
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
